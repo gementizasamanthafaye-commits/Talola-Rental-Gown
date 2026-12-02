@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Fitting Booking | TALOLA RENTAL DRESS</title>
+  <meta name="description" content="Book a fitting appointment or contact TALOLA RENTAL DRESS via form, map, or social media." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="crown">👑</span> TALOLA RENTAL DRESS</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Dresses</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="cart-btn" onclick="openCheckout()">🛍️ Bag (<span class="cart-count">0</span>)</button>
+  </nav>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>💌 Get In Touch & Book a Fitting</h2>
+      <p>Have sizing questions or want to schedule a studio visit? Message us below!</p>
+    </div>
+
+    <div class="grid-3" style="grid-template-columns:1fr 1fr;">
+      <div class="review-card">
+        <h3 style="margin-bottom:1rem;">Send Us a Message ✨</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="cName" required placeholder="Full Name" />
+          </div>
+          <div class="form-group">
+            <label>Email or Mobile Number</label>
+            <input type="text" id="cEmail" required placeholder="you@email.com / 09XX..." />
+          </div>
+          <div class="form-group">
+            <label>Inquiry Type</label>
+            <select id="cSubject">
+              <option>Fitting Appointment</option>
+              <option>Dress Availability Check</option>
+              <option>GCash Payment Verification</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="cMessage" rows="4" required placeholder="Tell us your event date and preferred dress..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;">Send Message 💖</button>
+        </form>
+      </div>
+
+      <div class="review-card">
+        <h3 style="margin-bottom:1rem;">Boutique Location & Socials 📍</h3>
+        <p><strong>Owner:</strong> KIARA LOUISE BARTOLOME</p>
+        <p><strong>GCash / Mobile:</strong> 09075393645</p>
+        <div class="social-links" style="justify-content:flex-start;margin:1rem 0;">
+          <a href="https://facebook.com" target="_blank" class="btn-secondary">Facebook</a>
+          <a href="https://instagram.com" target="_blank" class="btn-secondary">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" class="btn-secondary">TikTok</a>
+        </div>
+        <!-- Interactive Embedded Google Map -->
+        <iframe
+          title="Talola Rental Dress Location Map"
+          src="https://www.google.com/maps?q=Tagum+City,+Davao+del+Norte,+Philippines&output=embed"
+          width="100%"
+          height="260"
+          style="border:2px solid var(--pink-blush);border-radius:16px;"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>👑 TALOLA RENTAL DRESS</h3>
+    <p>GCash Official Merchant: KIARA LOUISE BARTOLOME • 09075393645</p>
+    <p style="font-size:0.85rem;opacity:0.8;margin-top:8px;">© 2026 TALOLA RENTAL DRESS. All rights reserved.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
